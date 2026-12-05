@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEasy | Online Shopping</title><link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="index.html"><span class="brand-mark">S</span> ShopEasy</a>
+  <nav><a href="index.html">Shop</a><a href="cart.html">Cart <span id="cartCount" class="badge">0</span></a><a href="orders.html" class="customer-link">My Orders</a><a href="admin.html" id="adminLink" class="hidden">Admin</a></nav>
+  <div class="auth-actions" id="authActions"><a class="button button-light" href="login.html">Log in</a><a class="button" href="register.html">Sign up</a></div>
+  <div class="auth-actions hidden" id="userActions"><span id="welcomeUser"></span><button class="button button-light" id="logoutBtn">Log out</button></div>
+</header>
+<main>
+  <section class="hero">
+    <div><p class="eyebrow">YOUR EVERYDAY MARKETPLACE</p><h1>Good finds.<br><span>Easy shopping.</span></h1><p class="hero-copy">Discover useful products for your everyday life, all in one place.</p><a href="#products" class="button">Explore products →</a></div>
+    <div class="hero-art"><div class="hero-circle"></div><div class="hero-card card-one">🎧<small>Tech essentials</small></div><div class="hero-card card-two">👟<small>Everyday style</small></div><div class="hero-card card-three">☕<small>Home comforts</small></div></div>
+  </section>
+  <section class="section" id="products">
+    <div class="section-heading"><div><p class="eyebrow">SHOP THE COLLECTION</p><h2>Popular picks</h2></div><span id="resultCount" class="muted"></span></div>
+    <div class="filters"><input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products"><select id="categoryFilter"><option value="">All categories</option></select><select id="sortFilter"><option value="">Latest</option><option value="price_asc">Price: low to high</option><option value="price_desc">Price: high to low</option></select></div>
+    <div id="message" class="message hidden"></div><div id="productGrid" class="product-grid"><div class="loading">Loading products...</div></div><div id="pagination" class="pagination"></div>
+  </section>
+  <section class="benefits"><div>📦 <strong>Easy ordering</strong><span>Simple checkout</span></div><div>💵 <strong>Cash on delivery</strong><span>Pay when it arrives</span></div><div>🔒 <strong>Secure account</strong><span>Your account is protected</span></div></section>
+</main>
+<footer><a class="brand" href="index.html">ShopEasy</a><p>Simple shopping for everyday needs.</p><small>Student project demonstration · No real payments accepted</small></footer>
+<script src="js/app.js"></script>
+</body></html>
