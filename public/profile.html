@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile - ShopEasy</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="container">
+    <div class="card auth-card">
+      <h1>My profile</h1>
+      <div id="alert" class="alert hidden" role="alert"></div>
+      <form id="profile-form" novalidate>
+        <div class="field"><label>Email</label><input id="email" disabled></div>
+        <div class="field"><label for="name">Name</label><input id="name" maxlength="60"><div class="field-error" data-for="name"></div></div>
+        <div class="field"><label for="phone">Phone (10 digits)</label><input id="phone" inputmode="numeric" maxlength="10"><div class="field-error" data-for="phone"></div></div>
+        <div class="field"><label for="address">Address</label><textarea id="address" rows="3" maxlength="300"></textarea><div class="field-error" data-for="address"></div></div>
+        <button class="btn btn-block" type="submit">Save changes</button>
+      </form>
+    </div>
+  </main>
+  <div id="toast-container"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/profile.js"></script>
+</body>
+</html>

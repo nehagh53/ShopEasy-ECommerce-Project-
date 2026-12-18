@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Categories - ShopEasy Admin</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="container">
+    <div class="page-head"><h1>Categories</h1></div>
+    <form class="filters" id="add-form">
+      <input id="new-name" placeholder="New category name" maxlength="50" aria-label="New category name">
+      <button class="btn" type="submit">Add category</button>
+    </form>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Name</th><th>Active products</th><th>Actions</th></tr></thead>
+      <tbody id="rows"><tr><td colspan="3" class="loading">Loading...</td></tr></tbody>
+    </table></div>
+  </main>
+  <div id="toast-container"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/admin-categories.js"></script>
+</body>
+</html>

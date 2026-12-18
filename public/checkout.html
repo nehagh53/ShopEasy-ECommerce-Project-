@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout - ShopEasy</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="container">
+    <h1>Checkout</h1>
+    <div id="alert" class="alert hidden" role="alert"></div>
+    <div class="two-col">
+      <form class="card" id="checkout-form" novalidate>
+        <h2>Shipping details</h2>
+        <div class="form-row">
+          <div class="field"><label for="name">Full name</label><input id="name" maxlength="60" autocomplete="name"><div class="field-error" data-for="name"></div></div>
+          <div class="field"><label for="phone">Phone (10 digits)</label><input id="phone" inputmode="numeric" maxlength="10" autocomplete="tel"><div class="field-error" data-for="phone"></div></div>
+        </div>
+        <div class="field"><label for="address">Address</label><textarea id="address" rows="3" maxlength="300" autocomplete="street-address"></textarea><div class="field-error" data-for="address"></div></div>
+        <div class="form-row">
+          <div class="field"><label for="city">City</label><input id="city" maxlength="60" autocomplete="address-level2"><div class="field-error" data-for="city"></div></div>
+          <div class="field"><label for="pincode">PIN code</label><input id="pincode" inputmode="numeric" maxlength="6" autocomplete="postal-code"><div class="field-error" data-for="pincode"></div></div>
+        </div>
+        <h2>Payment</h2>
+        <div class="alert alert-info">Cash on Delivery (COD) is the only payment method. Pay when your order arrives.</div>
+        <button class="btn btn-block" type="submit" id="place">Place order</button>
+      </form>
+      <aside class="card" id="summary"><div class="loading">Loading summary...</div></aside>
+    </div>
+  </main>
+  <div id="toast-container"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/checkout.js"></script>
+</body>
+</html>

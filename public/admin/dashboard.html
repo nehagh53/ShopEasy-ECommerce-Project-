@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard - ShopEasy Admin</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="container">
+    <h1>Admin dashboard</h1>
+    <div id="stats" class="stats"><div class="loading">Loading stats...</div></div>
+    <div class="card"><h2>Orders by status</h2><div id="by-status" class="actions"></div></div>
+    <p><a class="btn" href="/admin/products.html">Manage products</a>
+       <a class="btn btn-outline" href="/admin/orders.html">Manage orders</a></p>
+  </main>
+  <div id="toast-container"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/admin-dashboard.js"></script>
+</body>
+</html>

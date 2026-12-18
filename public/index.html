@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home - ShopEasy</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="container">
+    <h1>Shop our products</h1>
+    <div class="toolbar">
+      <form class="search-form" id="search-form">
+        <input type="search" id="search" placeholder="Search products by name..." aria-label="Search products" maxlength="100">
+        <button class="btn" type="submit">Search</button>
+      </form>
+      <select id="category" aria-label="Filter by category"><option value="">All categories</option></select>
+      <select id="sort" aria-label="Sort products">
+        <option value="newest">Newest first</option>
+        <option value="price_asc">Price: low to high</option>
+        <option value="price_desc">Price: high to low</option>
+      </select>
+    </div>
+    <div id="grid" class="grid"></div>
+    <div id="status" class="loading">Loading products...</div>
+    <div id="pagination" class="pagination"></div>
+  </main>
+  <div id="toast-container"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/home.js"></script>
+</body>
+</html>

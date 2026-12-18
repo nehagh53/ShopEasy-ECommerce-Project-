@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orders - ShopEasy Admin</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header id="navbar"></header>
+  <main class="container">
+    <div class="page-head"><h1>All orders</h1></div>
+    <div class="filters">
+      <select id="status-filter" aria-label="Filter by status">
+        <option value="">All statuses</option><option>Placed</option><option>Shipped</option><option>Delivered</option><option>Cancelled</option>
+      </select>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Order</th><th>Customer</th><th>Date</th><th>Total</th><th>Status</th><th>Update status</th><th></th></tr></thead>
+      <tbody id="rows"><tr><td colspan="7" class="loading">Loading...</td></tr></tbody>
+    </table></div>
+    <div id="pagination" class="pagination"></div>
+
+    <dialog id="dlg">
+      <div class="modal-head"><h2 id="dlg-title">Order</h2><button class="close-x" id="dlg-close" aria-label="Close">&times;</button></div>
+      <div id="dlg-body"></div>
+    </dialog>
+  </main>
+  <div id="toast-container"></div>
+  <script src="/js/common.js"></script>
+  <script src="/js/admin-orders.js"></script>
+</body>
+</html>
